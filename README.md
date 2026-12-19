@@ -34,4 +34,4 @@ In the recorded execution, test accuracy was 78.57% (110 of 140 records); precis
 
 ## Data source
 
-The source and license of the supplied CSV have not been verified. Confirm the dataset provenance and redistribution terms before publishing or reusing it.
+`Absenteeism_data.csv` was provided as course material in a data science course. Its columns match the public [Absenteeism at work](https://archive.ics.uci.edu/dataset/445/absenteeism+at+work) dataset from the UCI Machine Learning Repository (Martiniano and Ferreira, records from a courier company in Brazil, 2007–2010), which is published under a [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) license. The course version is modified (for example, it has a `Date` column and fewer fields). Credit for the original data goes to its UCI authors.
